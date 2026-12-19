@@ -1,0 +1,15 @@
+* projects.dat: one punched card, one ISPF menu line and one job step per project.
+* Read by src/profile.cbl and tools/fetch-stats.sh. Fields are separated by "|":
+*   repo | JCL step name (8 max, as JCL demands) | card stock colour | site | card text
+* Card text is punched in columns 8-72 (65 characters, upper case, IBM 029 code).
+cobolc|COBOLC|#f3e6c4|iladin.github.io/cobolc|COBOLC. A C COMPILER WRITTEN IN COBOL. IT RUNS DOOM.
+ourobol|OUROBOL|#f6d6c8|github.com/iladin/ourobol|OUROBOL. A COBOL COMPILER IN COBOL THAT COMPILES ITSELF.
+ferrobol|FERROBOL|#dfe9d2|iladin.github.io/ferrobol|FERROBOL. A COBOL COMPILER IN RUST: VM AND NATIVE .EXE.
+cobol2rust|COBOL2RS|#f7dfb4|iladin.github.io/cobol2rust|COBOL2RUST. COBOL IN, RUST OUT. ONE PYTHON FILE.
+cobfront|COBFRONT|#d9e4ee|iladin.github.io/cobfront|COBFRONT. ONE COBOL FRONT END FOR THE WHOLE FAMILY.
+crustsmith|CRUSTSMI|#e7dcef|iladin.github.io/crustsmith|CRUSTSMITH. CSMITH FOR COBOL. IT FINDS COMPILER BUGS.
+cobsmith|COBSMITH|#eee8c8|iladin.github.io/cobsmith|COBSMITH. RANDOM COBOL PROGRAMS FROM A SEED, IN PYTHON.
+cutlass|CUTLASS|#f3d9de|iladin.github.io/cutlass|CUTLASS. UNIT TESTS FOR COBOL, WRITTEN IN COBOL.
+cobol-bench|BENCH|#d6ebe6|github.com/iladin/cobol-bench|COBOL-BENCH. FOUR COMPILERS, EIGHT PROGRAMS, ONE RACE.
+couple-relay|RELAY|#f1e2cf|iladin.github.io/couple-relay|COUPLE-RELAY. AN MCP SERVER IN COBOL, SO TWO AIS CAN TALK.
+Awesome-COBOL|AWESOME|#e3e3d6|iladin.github.io/Awesome-COBOL|AWESOME-COBOL. THE CURATED LIST OF COBOL TOOLS AND RESOURCES.
