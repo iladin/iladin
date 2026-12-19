@@ -1,0 +1,57 @@
+name: nightly batch run
+
+# Renders the profile's pictures and pushes them to the `output` branch, which
+# README.md embeds from https://raw.githubusercontent.com/iladin/iladin/output/.
+#   1. tools/fetch-stats.sh asks the GitHub API for each project's numbers
+#   2. src/profile.cbl, compiled with GnuCOBOL, turns them into SVG
+#   3. Platane/snk draws the snake eating the contribution graph
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 00:00 UTC, when batch jobs run
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  render:
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: install GnuCOBOL
+        run: sudo apt-get update -q && sudo apt-get install -y -q gnucobol3
+
+      - name: fetch the numbers
+        run: make stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: compile and run profile.cbl
+        run: make render
+
+      - name: draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#1a7f37
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#2ef56d
+
+      - name: keep the pictures for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+
+      - name: push the pictures to the output branch
+        if: github.event_name != 'pull_request'
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

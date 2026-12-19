@@ -1,0 +1,110 @@
+* hero.scr: the 3270 screen in the profile's header, 80 columns by 24 rows (a Model 2).
+* src/profile.cbl turns each line into SVG. Columns of this file:
+*   1     scene: 0 always shown, 1 the editor, 2 the menu (scene 2 replaces scene 1)
+*   2-3   screen row, 01-25 (25 is the operator information area under the screen)
+*   4-5   screen column, 01-80
+*   6     colour, the 3270's seven: G green, B blue, R red, P pink, T turquoise, Y yellow, W white
+*   7     S shown when the scene starts, Q shown when the typing gets there, T typed, C cursor
+*   8     a bar, so the text below can start with spaces
+*   9-    the text. @@NAME@@ is replaced by a live number (see SET-TOKENS).
+*
+* Scene 1: ISPF EDIT, typing a COBOL program about the author.
+10102WS|EDIT       ILADIN.PROFILE.COBOL(ME) - 01.00          Columns 00001 00072
+10202GS|Command ===>
+10265GS|Scroll ===>
+10277TS|CSR
+10302RS|******
+10309BS|***************************** Top of Data ******************************
+10402TQ|000100
+10415GT|IDENTIFICATION DIVISION.
+10502TQ|000200
+10515GT|PROGRAM-ID.  ILADIN.
+10602TQ|000300
+10615GT|AUTHOR.      DANIEL.
+10702TQ|000400
+10714YT|* WRITES COMPILERS FOR A @@AGE@@-YEAR-OLD LANGUAGE,
+10802TQ|000500
+10814YT|* THEN MAKES EVERY ONE OF THEM PROVE THAT IT WORKS.
+10902TQ|000600
+10915GT|PROCEDURE DIVISION.
+11002TQ|000700
+11019WT|PERFORM COMPILE-C-INTO-COBOL.
+11102TQ|000800
+11119WT|PERFORM COMPILE-COBOL-WITH-COBOL.
+11202TQ|000900
+11219WT|PERFORM FUZZ-EVERY-COMPILER
+11302TQ|001000
+11323WT|UNTIL BUGS-FOUND = ZERO.
+11402TQ|001100
+11419WT|STOP RUN.
+11502RQ|******
+11509BQ|**************************** Bottom of Data ****************************
+10215TT|SUBMIT
+12202WQ|IKJ56250I JOB PROFILE(JOB00042) SUBMITTED
+12302WQ|***
+*
+* Scene 2: the ISPF primary option menu, one option per project, live numbers on the right.
+20103WS|Menu  Utilities  Compilers  Fuzzers  Help
+20202BS|------------------------------------------------------------------------------
+20328WS|ILADIN Primary Option Menu
+20502GS|Option ===>
+20514TC|
+20703WS|1
+20705TS|COBOLC
+20716GS|C compiler written in COBOL
+20803WS|2
+20805TS|OUROBOL
+20816GS|COBOL compiler that compiles itself
+20903WS|3
+20905TS|FERROBOL
+20916GS|COBOL compiler in Rust
+21003WS|4
+21005TS|COBOL2RS
+21016GS|COBOL to Rust transpiler
+21103WS|5
+21105TS|COBFRONT
+21116GS|One COBOL parser for all of them
+21203WS|6
+21205TS|CRUSTSMI
+21216GS|csmith for COBOL: finds bugs
+21303WS|7
+21305TS|COBSMITH
+21316GS|Random COBOL, in Python
+21403WS|8
+21405TS|CUTLASS
+21416GS|Unit tests for COBOL
+21503WS|9
+21505TS|BENCH
+21516GS|Four compilers, one race
+21603WS|R
+21605TS|RELAY
+21616GS|MCP server written in COBOL
+21703WS|A
+21705TS|AWESOME
+21716GS|The curated COBOL list
+21803WS|X
+21805TS|EXIT
+21816GS|Terminate ISPF (unsupported)
+20755GS|User ID . :
+20767TS|ILADIN
+20855GS|Date  . . :
+20867TS|@@DATE@@
+20955GS|Repos . . :
+20967TS|@@REPOS@@
+21055GS|Commits . :
+21067TS|@@COMMITS@@
+21155GS|CI green  :
+21167TS|@@GREEN@@ of @@REPOS@@
+21255GS|Source  . :
+21267TS|@@KB@@ KB
+21355GS|COBOL age :
+21367TS|@@AGE@@ years
+21455GS|System ID :
+21467TS|GITHUB
+22002WS|Enter X to Terminate using log/list defaults
+22302BS|F1=Help   F2=Split   F3=Exit   F7=Backward   F8=Forward   F10=Actions
+*
+* The operator information area, in every scene.
+02502BS|4A
+02506WS|ILADIN
+02544BS|RENDERED BY PROFILE.CBL @@TIME@@ UTC
