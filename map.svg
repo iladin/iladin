@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660" role="img" aria-label="System flowchart of the COBOL projects: cobsmith grew into crustsmith, which fuzzes ferrobol, cobol2rust, GnuCOBOL and gcobol; cobfront parses for ferrobol, cobol2rust and crustsmith; cutlass tests and cobol-bench races the compilers; ourobol bootstraps on GnuCOBOL and gcobol; cobolc emits COBOL for GnuCOBOL; couple-relay is built with gcobol; Awesome-COBOL lists all of it.">
+<title>System flowchart: how the COBOL projects fit together</title>
+<!-- Drawn with the symbols of a 1960s flowcharting template. src/profile.cbl adds the font. -->
+<defs>
+<style>
+@font-face{font-family:i3270;src:url(data:font/woff2;base64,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) format("woff2")}
+text{font-family:i3270,"IBM Plex Mono",Consolas,monospace;fill:#eaf3ff}
+.nm{font-size:17px;text-anchor:middle}
+.sb{font-size:11px;text-anchor:middle;fill:#9fc3e6}
+.lb{font-size:10.5px;fill:#ffd37a}
+.lr{font-size:10.5px;fill:#ff8f8f}
+.tt{font-size:12px;fill:#9fc3e6;letter-spacing:1.5px}
+.sym{fill:#0f3560;stroke:#eaf3ff;stroke-width:1.6}
+.ref{fill:#14324f;stroke:#ffd37a;stroke-width:1.6;stroke-dasharray:6 3}
+.mine{fill:#0f3560;stroke:#7fe3ff;stroke-width:2}
+.fl{fill:none;stroke:#ffd37a;stroke-width:1.6;stroke-dasharray:7 5;animation:flow 1.2s linear infinite}
+.fr{fill:none;stroke:#ff8f8f;stroke-width:1.6;stroke-dasharray:3 4;animation:flow 1.6s linear infinite}
+.bed{fill:#ffffff06;stroke:#9fc3e6;stroke-width:1;stroke-dasharray:2 4}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes glow{0%,100%{opacity:.25}50%{opacity:.75}}
+.pulse{animation:glow 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.fl,.fr,.pulse{animation:none}}
+</style>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+</pattern>
+<pattern id="grid5" width="100" height="100" patternUnits="userSpaceOnUse">
+<path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+</pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="#ffd37a"/>
+</marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10Z" fill="#ff8f8f"/>
+</marker>
+<radialGradient id="lamp" cx="50%" cy="40%" r="70%">
+<stop offset="0" stop-color="#1a4b80"/><stop offset="1" stop-color="#082340"/>
+</radialGradient>
+</defs>
+
+<rect width="1000" height="660" rx="14" fill="url(#lamp)"/>
+<rect width="1000" height="660" rx="14" fill="url(#grid)"/>
+<rect width="1000" height="660" rx="14" fill="url(#grid5)"/>
+<rect x="12" y="12" width="976" height="636" rx="8" fill="none" stroke="#eaf3ff" stroke-opacity=".35"/>
+<text class="tt" x="30" y="40">SYSTEM FLOWCHART  ·  THE ILADIN COBOL WORKS</text>
+
+<!-- row 1: generators, the front end, the list -->
+<!-- cobsmith: punched card symbol -->
+<path class="sym" d="M52 72H222V132H40V84Z"/>
+<text class="nm" x="131" y="99">cobsmith</text>
+<text class="sb" x="131" y="117">random COBOL · Python</text>
+<!-- crustsmith: card deck symbol -->
+<path class="sym" d="M300 64H470V124H300Z" opacity=".55"/>
+<path class="sym" d="M295 68H465V128H295Z" opacity=".8"/>
+<path class="mine" d="M302 72H460V132H290V84Z"/>
+<text class="nm" x="375" y="99">crustsmith</text>
+<text class="sb" x="375" y="117">csmith for COBOL · Rust</text>
+<!-- cobfront: predefined process -->
+<rect class="sym" x="560" y="72" width="190" height="60"/>
+<path d="M574 72V132M736 72V132" stroke="#eaf3ff" stroke-width="1.6"/>
+<text class="nm" x="655" y="99">cobfront</text>
+<text class="sb" x="655" y="117">one parser · Rust</text>
+<!-- Awesome-COBOL: document symbol -->
+<path class="sym" d="M800 66H960V122C920 108 890 140 800 124Z"/>
+<text class="nm" x="880" y="92">Awesome-COBOL</text>
+<text class="sb" x="880" y="109">lists all of this</text>
+
+<path class="fl" d="M224 102H286" marker-end="url(#ah)"/>
+<text class="lb" x="232" y="94">grew</text>
+<text class="lb" x="232" y="120">into</text>
+<path class="fl" d="M558 102H476" marker-end="url(#ah)"/>
+<text class="lb" x="490" y="94">AST</text>
+
+<!-- row 2: the test bed, four compilers -->
+<rect class="bed" x="30" y="214" width="940" height="128" rx="10"/>
+<text class="tt" x="44" y="236">TEST BED  ·  FOUR COBOL COMPILERS, ONE PROGRAM, SAME OUTPUT?</text>
+<rect class="mine" x="50" y="256" width="190" height="64"/>
+<text class="nm" x="145" y="284">ferrobol</text>
+<text class="sb" x="145" y="303">COBOL compiler · Rust</text>
+<rect class="mine" x="280" y="256" width="190" height="64"/>
+<text class="nm" x="375" y="284">cobol2rust</text>
+<text class="sb" x="375" y="303">COBOL → Rust · Python</text>
+<rect class="ref" x="530" y="256" width="190" height="64" rx="32"/>
+<text class="nm" x="625" y="284">GnuCOBOL</text>
+<text class="sb" x="625" y="303">the reference · cobc</text>
+<rect class="ref" x="760" y="256" width="190" height="64" rx="32"/>
+<text class="nm" x="855" y="284">gcobol</text>
+<text class="sb" x="855" y="303">GCC's COBOL</text>
+
+<!-- crustsmith fuzzes the bed; bugs go upstream -->
+<path class="fl" d="M375 134V212" marker-end="url(#ah)"/>
+<text class="lb" x="366" y="174" text-anchor="end">fuzzes all four,</text>
+<text class="lb" x="366" y="188" text-anchor="end">diffs the output</text>
+<path class="fl" d="M600 134V152H160V212" marker-end="url(#ah)"/>
+<path class="fl" d="M630 134V212" marker-end="url(#ah)"/>
+<text class="lb" x="640" y="168">parses for ferrobol</text>
+<text class="lb" x="640" y="182">and cobol2rust</text>
+<path class="fr" d="M470 120C780 140 880 170 880 250" marker-end="url(#ar)"/>
+<text class="lr" x="742" y="196">bugs filed</text>
+<text class="lr" x="742" y="210">with repros</text>
+
+<!-- row 3: what runs on the bed -->
+<!-- cutlass: decision symbol -->
+<path class="sym" d="M135 430L225 470L135 510L45 470Z"/>
+<text class="nm" x="135" y="468">cutlass</text>
+<text class="sb" x="135" y="484">PASS?</text>
+<!-- cobol-bench: magnetic tape symbol -->
+<circle class="sym" cx="345" cy="470" r="40"/>
+<path d="M345 510H400" stroke="#eaf3ff" stroke-width="1.6"/>
+<text class="nm" x="345" y="468">bench</text>
+<text class="sb" x="345" y="484">one race</text>
+<!-- ourobol: process, eating its tail -->
+<rect class="mine" x="460" y="438" width="180" height="64"/>
+<text class="nm" x="550" y="466">ourobol</text>
+<text class="sb" x="550" y="485">COBOL in COBOL</text>
+<path d="M620 446a10 10 0 1 1 -6 -2" fill="none" stroke="#7fe3ff" stroke-width="1.6" marker-end="url(#ah)"/>
+<!-- cobolc: process -->
+<rect class="mine" x="670" y="438" width="140" height="64"/>
+<text class="nm" x="740" y="466">cobolc</text>
+<text class="sb" x="740" y="485">C → COBOL</text>
+<rect class="pulse" x="666" y="434" width="148" height="72" fill="none" stroke="#7fe3ff" stroke-width="3" rx="3"/>
+<!-- couple-relay: communication link + display -->
+<path class="sym" d="M860 438H950V502H860C836 490 836 450 860 438Z"/>
+<text class="nm" x="900" y="466">relay</text>
+<text class="sb" x="900" y="485">MCP · COBOL</text>
+
+<path class="fl" d="M135 428V380H145V344" marker-end="url(#ah)"/>
+<text class="lb" x="152" y="392">unit tests,</text>
+<text class="lb" x="152" y="406">on three of</text>
+<text class="lb" x="152" y="420">the four</text>
+<path class="fl" d="M345 428V344" marker-end="url(#ah)"/>
+<text class="lb" x="354" y="374">times what</text>
+<text class="lb" x="354" y="388">all four build</text>
+<path class="fl" d="M530 436V380H600V344" marker-end="url(#ah)"/>
+<path class="fl" d="M570 436V392H830V344" marker-end="url(#ah)"/>
+<text class="lb" x="522" y="414" text-anchor="end">bootstraps on both:</text>
+<text class="lb" x="522" y="428" text-anchor="end">stage 1 = stage 2</text>
+<path class="fl" d="M740 436V408H650V344" marker-end="url(#ah)"/>
+<text class="lb" x="748" y="420">its COBOL,</text>
+<text class="lb" x="748" y="432">for cobc</text>
+<path class="fl" d="M900 436V344" marker-end="url(#ah)"/>
+<text class="lb" x="908" y="374">built</text>
+<text class="lb" x="908" y="388">with</text>
+
+<!-- legend and title block -->
+<g transform="translate(30 540)">
+<rect x="0" y="0" width="560" height="92" fill="#ffffff06" stroke="#eaf3ff" stroke-opacity=".35"/>
+<rect class="mine" x="14" y="16" width="34" height="20"/><text class="sb" x="98" y="30">mine</text>
+<rect class="ref" x="150" y="16" width="34" height="20" rx="10"/><text class="sb" x="236" y="30">upstream</text>
+<path class="fl" d="M300 26H350" marker-end="url(#ah)"/><text class="sb" x="398" y="30">feeds</text>
+<path class="fr" d="M440 26H490" marker-end="url(#ar)"/><text class="sb" x="525" y="30">bugs</text>
+<text class="sb" x="14" y="64" style="text-anchor:start">Symbols from a flowcharting template: card, card deck,</text>
+<text class="sb" x="14" y="80" style="text-anchor:start">predefined process, document, decision, magnetic tape.</text>
+</g>
+<g transform="translate(610 540)">
+<rect x="0" y="0" width="360" height="92" fill="#ffffff06" stroke="#eaf3ff" stroke-opacity=".35"/>
+<path d="M0 30H360M0 61H360M180 30V92" stroke="#eaf3ff" stroke-opacity=".35"/>
+<text class="tt" x="12" y="21">DWG ILADIN-0001   SHEET 1 OF 1</text>
+<text class="sb" x="12" y="50" style="text-anchor:start">DRAWN BY PROFILE.CBL</text>
+<text class="sb" x="192" y="50" style="text-anchor:start">SCALE: NONE</text>
+<text class="sb" x="12" y="81" style="text-anchor:start">CHECKED: GNUCOBOL</text>
+<text class="sb" x="192" y="81" style="text-anchor:start">REV 2026-12-19</text>
+</g>
+</svg>
