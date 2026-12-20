@@ -4,11 +4,17 @@
 #   repo|stars|commits|last push (YYYY-MM-DD)|language|CI (success, failure or none)|source KB
 # Needs `gh` with a token (GH_TOKEN in Actions). Offline? OFFLINE=1 writes zeros.
 set -euo pipefail
-owner=${OWNER:-iladin}
 mkdir -p build
 out=build/stats.dat
 : > "$out.tmp"
-grep -v '^\*' data/projects.dat | cut -d'|' -f1 | while read -r repo; do
+# The owner comes from the site column: github.com/<owner>/... or <owner>.github.io/...
+# (most projects live in the cobolverse org, Awesome-COBOL under iladin).
+grep -v '^\*' data/projects.dat | cut -d'|' -f1,4 | while IFS='|' read -r repo site; do
+  case "$site" in
+    github.com/*) owner=${site#github.com/}; owner=${owner%%/*} ;;
+    *.github.io*) owner=${site%%.github.io*} ;;
+    *) echo "fetch-stats: can't tell who owns $repo from its site, $site" >&2; exit 1 ;;
+  esac
   if [ -n "${OFFLINE:-}" ]; then
     echo "$repo|0|0|0000-00-00|COBOL|none|0" >> "$out.tmp"; continue
   fi
