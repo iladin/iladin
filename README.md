@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <a href="https://iladin.github.io/cobolc/">
+  <a href="https://cobolverse.github.io/cobolc/">
     <img src="https://raw.githubusercontent.com/iladin/iladin/output/hero.svg" width="100%" alt="A 3270 terminal. ISPF EDIT types a COBOL program: PROGRAM-ID ILADIN, AUTHOR DANIEL, writes compilers for a 67-year-old language, then makes every one of them prove that it works. It is submitted, and the screen becomes the ILADIN Primary Option Menu: one option per COBOL project, with live commit counts and CI status.">
   </a>
 </p>
@@ -12,7 +12,8 @@
 <h3 align="center">I write COBOL compilers in COBOL, in Rust and in Python,<br>a C compiler that emits COBOL, and the fuzzers that make them all agree.</h3>
 
 <p align="center">
-  <a href="https://iladin.github.io/cobolc/#doom"><b>Play DOOM on COBOL</b></a> ·
+  <a href="https://cobolverse.github.io/cobolc/#doom"><b>Play DOOM on COBOL</b></a> ·
+  <a href="https://cobolverse.github.io/"><b>cobolverse</b></a> ·
   <a href="#the-deck">The deck</a> ·
   <a href="#how-it-fits-together">The flowchart</a> ·
   <a href="#tonights-batch-run">Tonight's batch run</a> ·
@@ -23,76 +24,76 @@
 
 ## DOOM, on COBOL
 
-<a href="https://iladin.github.io/cobolc/#doom"><img align="right" width="46%" src="https://raw.githubusercontent.com/iladin/cobolc/main/web/site/og.png" alt="cobolc: a C compiler that emits COBOL, written in COBOL, running DOOM in a browser"></a>
+<a href="https://cobolverse.github.io/cobolc/#doom"><img align="right" width="46%" src="https://raw.githubusercontent.com/cobolverse/cobolc/main/web/site/og.png" alt="cobolc: a C compiler that emits COBOL, written in COBOL, running DOOM in a browser"></a>
 
-**[cobolc](https://github.com/iladin/cobolc)** is a C compiler whose back end emits COBOL, and it is written in COBOL.
+**[cobolc](https://github.com/cobolverse/cobolc)** is a C compiler whose back end emits COBOL, and it is written in COBOL.
 
 ```
 C ──clang──▶ LLVM IR ──cobolc──▶ COBOL ──cobc──▶ C ──cc──▶ a.out
 ```
 
-- **DOOM** goes through 287,694 lines of COBOL, then WebAssembly, and [plays in your browser](https://iladin.github.io/cobolc/#doom), with a button that checks its pixels against native gcc.
+- **DOOM** goes through 287,694 lines of COBOL, then WebAssembly, and [plays in your browser](https://cobolverse.github.io/cobolc/#doom), with a button that checks its pixels against native gcc.
 - **Lua 5.4** is 353,809 lines of COBOL and passes 18 files of Lua's own test suite.
 - **SQLite** is 1.4 million lines of COBOL and matches native gcc byte for byte.
 - **It compiles itself** (`make stage2`), and every test exits 42.
 
-Its sibling **[ourobol](https://github.com/iladin/ourobol)** goes the other way: a COBOL compiler, written in COBOL, that compiles itself. Built by gcobol and by GnuCOBOL, it writes the same C byte for byte (diverse double-compiling).
+Its sibling **[ourobol](https://github.com/cobolverse/ourobol)** goes the other way: a COBOL compiler, written in COBOL, that compiles itself. Built by gcobol and by GnuCOBOL, it writes the same C byte for byte (diverse double-compiling).
 
 <br clear="right">
 
 ## The deck
 
-Eleven projects, eleven punched cards. `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
+Eleven projects, eleven punched cards. Ten of them live in the [cobolverse](https://github.com/cobolverse) org, with 15 more COBOL tools (a GPU compiler, a language server, a time-travel debugger, coverage, a package manager), and its [home page](https://cobolverse.github.io/) is a 3270 you can log on to. `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/iladin/cobolc"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobolc.svg" width="100%" alt="Punched card: COBOLC. A C COMPILER WRITTEN IN COBOL. IT RUNS DOOM."></a>
-<br><b><a href="https://github.com/iladin/cobolc">cobolc</a></b> · C → COBOL, written in COBOL. DOOM, Lua and SQLite run on it. <a href="https://iladin.github.io/cobolc/">Site</a>
+<a href="https://github.com/cobolverse/cobolc"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobolc.svg" width="100%" alt="Punched card: COBOLC. A C COMPILER WRITTEN IN COBOL. IT RUNS DOOM."></a>
+<br><b><a href="https://github.com/cobolverse/cobolc">cobolc</a></b> · C → COBOL, written in COBOL. DOOM, Lua and SQLite run on it. <a href="https://cobolverse.github.io/cobolc/">Site</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/iladin/ourobol"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-ourobol.svg" width="100%" alt="Punched card: OUROBOL. A COBOL COMPILER IN COBOL THAT COMPILES ITSELF."></a>
-<br><b><a href="https://github.com/iladin/ourobol">ourobol</a></b> · A self-hosting COBOL compiler in COBOL. Stage 1 = stage 2, on two unrelated COBOL compilers.
+<a href="https://github.com/cobolverse/ourobol"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-ourobol.svg" width="100%" alt="Punched card: OUROBOL. A COBOL COMPILER IN COBOL THAT COMPILES ITSELF."></a>
+<br><b><a href="https://github.com/cobolverse/ourobol">ourobol</a></b> · A self-hosting COBOL compiler in COBOL. Stage 1 = stage 2, on two unrelated COBOL compilers.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/iladin/ferrobol"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-ferrobol.svg" width="100%" alt="Punched card: FERROBOL. A COBOL COMPILER IN RUST: VM AND NATIVE .EXE."></a>
-<br><b><a href="https://github.com/iladin/ferrobol">ferrobol</a></b> · A COBOL compiler in Rust: a bytecode VM, and Cranelift for a standalone .exe in about 100 ms. <a href="https://iladin.github.io/ferrobol/">Site</a>
+<a href="https://github.com/cobolverse/ferrobol"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-ferrobol.svg" width="100%" alt="Punched card: FERROBOL. A COBOL COMPILER IN RUST: VM AND NATIVE .EXE."></a>
+<br><b><a href="https://github.com/cobolverse/ferrobol">ferrobol</a></b> · A COBOL compiler in Rust: a bytecode VM, and Cranelift for a standalone .exe in about 100 ms. <a href="https://cobolverse.github.io/ferrobol/">Site</a>
 </td>
 <td valign="top">
-<a href="https://github.com/iladin/cobol2rust"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobol2rust.svg" width="100%" alt="Punched card: COBOL2RUST. COBOL IN, RUST OUT. ONE PYTHON FILE."></a>
-<br><b><a href="https://github.com/iladin/cobol2rust">cobol2rust</a></b> · COBOL to Rust in one dependency-free Python file. Its programs beat GnuCOBOL's by 8–25× on integer work. <a href="https://iladin.github.io/cobol2rust/">Playground</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/iladin/cobfront"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobfront.svg" width="100%" alt="Punched card: COBFRONT. ONE COBOL FRONT END FOR THE WHOLE FAMILY."></a>
-<br><b><a href="https://github.com/iladin/cobfront">cobfront</a></b> · One COBOL front end (source formats, <code>COPY ... REPLACING</code>, parser, AST), checked against <code>cobc -E</code>. <a href="https://iladin.github.io/cobfront/">Playground</a>
-</td>
-<td valign="top">
-<a href="https://github.com/iladin/crustsmith"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-crustsmith.svg" width="100%" alt="Punched card: CRUSTSMITH. CSMITH FOR COBOL. IT FINDS COMPILER BUGS."></a>
-<br><b><a href="https://github.com/iladin/crustsmith">crustsmith</a></b> · csmith for COBOL: random, valid, seed-reproducible programs, about 1,500 a second. It has found bugs in gcobol. <a href="https://iladin.github.io/crustsmith/">Playground</a>
+<a href="https://github.com/cobolverse/cobol2rust"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobol2rust.svg" width="100%" alt="Punched card: COBOL2RUST. COBOL IN, RUST OUT. ONE PYTHON FILE."></a>
+<br><b><a href="https://github.com/cobolverse/cobol2rust">cobol2rust</a></b> · COBOL to Rust in one dependency-free Python file. Its programs beat GnuCOBOL's by 8–25× on integer work. <a href="https://cobolverse.github.io/cobol2rust/">Playground</a>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/iladin/cobsmith"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobsmith.svg" width="100%" alt="Punched card: COBSMITH. RANDOM COBOL PROGRAMS FROM A SEED, IN PYTHON."></a>
-<br><b><a href="https://github.com/iladin/cobsmith">cobsmith</a></b> · The original generator, in Python, that crustsmith grew out of. <a href="https://iladin.github.io/cobsmith/">Playground</a>
+<a href="https://github.com/cobolverse/cobfront"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobfront.svg" width="100%" alt="Punched card: COBFRONT. ONE COBOL FRONT END FOR THE WHOLE FAMILY."></a>
+<br><b><a href="https://github.com/cobolverse/cobfront">cobfront</a></b> · One COBOL front end (source formats, <code>COPY ... REPLACING</code>, parser, AST), checked against <code>cobc -E</code>. <a href="https://cobolverse.github.io/cobfront/">Playground</a>
 </td>
 <td valign="top">
-<a href="https://github.com/iladin/cutlass"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cutlass.svg" width="100%" alt="Punched card: CUTLASS. UNIT TESTS FOR COBOL, WRITTEN IN COBOL."></a>
-<br><b><a href="https://github.com/iladin/cutlass">cutlass</a></b> · COBOL Unit Tests, Lightly Assembled, Shell-Scripted. Mocks, JUnit XML, any compiler. <a href="https://iladin.github.io/cutlass/">Site</a>
+<a href="https://github.com/cobolverse/crustsmith"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-crustsmith.svg" width="100%" alt="Punched card: CRUSTSMITH. CSMITH FOR COBOL. IT FINDS COMPILER BUGS."></a>
+<br><b><a href="https://github.com/cobolverse/crustsmith">crustsmith</a></b> · csmith for COBOL: random, valid, seed-reproducible programs, about 1,500 a second. It has found bugs in gcobol. <a href="https://cobolverse.github.io/crustsmith/">Playground</a>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/iladin/cobol-bench"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobol-bench.svg" width="100%" alt="Punched card: COBOL-BENCH. FOUR COMPILERS, EIGHT PROGRAMS, ONE RACE."></a>
-<br><b><a href="https://github.com/iladin/cobol-bench">cobol-bench</a></b> · GnuCOBOL, gcobol, cobol2rust and ferrobol race eight programs. Every run is an OpenTelemetry trace.
+<a href="https://github.com/cobolverse/cobsmith"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobsmith.svg" width="100%" alt="Punched card: COBSMITH. RANDOM COBOL PROGRAMS FROM A SEED, IN PYTHON."></a>
+<br><b><a href="https://github.com/cobolverse/cobsmith">cobsmith</a></b> · The original generator, in Python, that crustsmith grew out of. <a href="https://cobolverse.github.io/cobsmith/">Playground</a>
 </td>
 <td valign="top">
-<a href="https://github.com/iladin/couple-relay"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-couple-relay.svg" width="100%" alt="Punched card: COUPLE-RELAY. AN MCP SERVER IN COBOL, SO TWO AIS CAN TALK."></a>
-<br><b><a href="https://github.com/iladin/couple-relay">couple-relay</a></b> · An MCP server written in COBOL and built with gcobol, so two AI assistants can leave each other notes. <a href="https://iladin.github.io/couple-relay/">Site</a>
+<a href="https://github.com/cobolverse/cutlass"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cutlass.svg" width="100%" alt="Punched card: CUTLASS. UNIT TESTS FOR COBOL, WRITTEN IN COBOL."></a>
+<br><b><a href="https://github.com/cobolverse/cutlass">cutlass</a></b> · COBOL Unit Tests, Lightly Assembled, Shell-Scripted. Mocks, JUnit XML, any compiler. <a href="https://cobolverse.github.io/cutlass/">Site</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/cobolverse/cobol-bench"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-cobol-bench.svg" width="100%" alt="Punched card: COBOL-BENCH. FOUR COMPILERS, EIGHT PROGRAMS, ONE RACE."></a>
+<br><b><a href="https://github.com/cobolverse/cobol-bench">cobol-bench</a></b> · GnuCOBOL, gcobol, cobol2rust and ferrobol race eight programs. Every run is an OpenTelemetry trace.
+</td>
+<td valign="top">
+<a href="https://github.com/cobolverse/couple-relay"><img src="https://raw.githubusercontent.com/iladin/iladin/output/card-couple-relay.svg" width="100%" alt="Punched card: COUPLE-RELAY. AN MCP SERVER IN COBOL, SO TWO AIS CAN TALK."></a>
+<br><b><a href="https://github.com/cobolverse/couple-relay">couple-relay</a></b> · An MCP server written in COBOL and built with gcobol, so two AI assistants can leave each other notes. <a href="https://cobolverse.github.io/couple-relay/">Site</a>
 </td>
 </tr>
 <tr>
@@ -144,7 +145,7 @@ I'm a DevOps engineer and Java developer. I build the platforms and pipelines ot
 Kubernetes · Docker · Terraform · Ansible · GitLab CI · GitHub Actions · Kafka · Debezium · PostgreSQL · DB2 · Java (Quarkus) · Go · Bash · C · Prometheus · Grafana · OpenTelemetry
 
 - [**godot-web-games**](https://github.com/iladin/godot-web-games): an AI coding agent turns a one-line pitch into a Godot 4 browser game. [Play them](https://iladin.github.io/godot-web-games/).
-- [**gcobol-docker**](https://github.com/iladin/gcobol-docker): GCC with its COBOL front end, in an AlmaLinux 9 image.
+- [**gcobol-docker**](https://github.com/cobolverse/gcobol-docker): GCC with its COBOL front end, in an AlmaLinux 9 image.
 - [**auditdldd**](https://github.com/iladin/auditdldd): an Ansible role for auditd watches on sensitive binaries and every shared library they load.
 - [**derro**](https://github.com/iladin/derro): an AlmaLinux 9 container that behaves like a Vagrant box.
 - [**actlikehub**](https://github.com/iladin/actlikehub): GitHub Actions workflows into `.gitlab-ci.yml`, in Go.
