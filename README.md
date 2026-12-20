@@ -43,7 +43,7 @@ Its sibling **[ourobol](https://github.com/cobolverse/ourobol)** goes the other 
 
 ## The deck
 
-Eleven projects, eleven punched cards. Ten of them live in the [cobolverse](https://github.com/cobolverse) org, whose [home page](https://cobolverse.github.io/) is a 3270 you can log on to. `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
+Eleven projects, eleven punched cards. Ten of them live in the [cobolverse](https://github.com/cobolverse) org, with 15 more COBOL tools (a GPU compiler, a language server, a time-travel debugger, coverage, a package manager), and its [home page](https://cobolverse.github.io/) is a 3270 you can log on to. `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
 
 <table>
 <tr>
@@ -145,7 +145,7 @@ I'm a DevOps engineer and Java developer. I build the platforms and pipelines ot
 Kubernetes · Docker · Terraform · Ansible · GitLab CI · GitHub Actions · Kafka · Debezium · PostgreSQL · DB2 · Java (Quarkus) · Go · Bash · C · Prometheus · Grafana · OpenTelemetry
 
 - [**godot-web-games**](https://github.com/iladin/godot-web-games): an AI coding agent turns a one-line pitch into a Godot 4 browser game. [Play them](https://iladin.github.io/godot-web-games/).
-- [**gcobol-docker**](https://github.com/iladin/gcobol-docker): GCC with its COBOL front end, in an AlmaLinux 9 image.
+- [**gcobol-docker**](https://github.com/cobolverse/gcobol-docker): GCC with its COBOL front end, in an AlmaLinux 9 image.
 - [**auditdldd**](https://github.com/iladin/auditdldd): an Ansible role for auditd watches on sensitive binaries and every shared library they load.
 - [**derro**](https://github.com/iladin/derro): an AlmaLinux 9 container that behaves like a Vagrant box.
 - [**actlikehub**](https://github.com/iladin/actlikehub): GitHub Actions workflows into `.gitlab-ci.yml`, in Go.
