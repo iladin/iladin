@@ -12,13 +12,19 @@
 <h3 align="center">I write COBOL compilers in COBOL, in Rust and in Python,<br>a C compiler that emits COBOL, and the fuzzers that make them all agree.</h3>
 
 <p align="center">
+  <a href="https://cobolverse.github.io/"><b>Log on to cobolverse</b></a> ·
   <a href="https://cobolverse.github.io/cobolc/#doom"><b>Play DOOM on COBOL</b></a> ·
-  <a href="https://cobolverse.github.io/"><b>cobolverse</b></a> ·
   <a href="#the-deck">The deck</a> ·
   <a href="#how-it-fits-together">The flowchart</a> ·
   <a href="#tonights-batch-run">Tonight's batch run</a> ·
   <a href="https://iladin.github.io/Awesome-COBOL/">Awesome COBOL</a>
 </p>
+
+## The cobolverse
+
+<a href="https://cobolverse.github.io/"><img src="https://cobolverse.github.io/banner.svg" width="100%" alt="The cobolverse org's 3270 logon screen: COBOLVERSE in block letters with tonight's totals, then its application menu, one line per project."></a>
+
+My COBOL work lives in one GitHub org, **[cobolverse](https://github.com/cobolverse)**: 25 repositories of compilers, fuzzers, a language server, a debugger, coverage, a package manager and tests that make them all agree. Its home page, **[cobolverse.github.io](https://cobolverse.github.io/)**, is a 3270 terminal you can log on to, rendered every night by a COBOL program.
 
 <br>
 
@@ -43,7 +49,7 @@ Its sibling **[ourobol](https://github.com/cobolverse/ourobol)** goes the other 
 
 ## The deck
 
-Eleven projects, eleven punched cards. Ten of them live in the [cobolverse](https://github.com/cobolverse) org, with 15 more COBOL tools (a GPU compiler, a language server, a time-travel debugger, coverage, a package manager), and its [home page](https://cobolverse.github.io/) is a 3270 you can log on to. `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
+Eleven projects, eleven punched cards. Ten of them are in [cobolverse](https://github.com/cobolverse), next to 15 more COBOL tools (a GPU compiler, a language server, a time-travel debugger, coverage, a package manager). `profile.cbl` punches each one in IBM 029 code, column by column, the way a keypunch did. Columns 1–6 are a sequence number, column 7 is `*` and 73–80 name the deck, so in order the cards are a valid fixed-format COBOL comment block.
 
 <table>
 <tr>
